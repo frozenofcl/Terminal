@@ -35,19 +35,19 @@ const LOCAL_KNOWLEDGE = [
   },
   {
     keywords: ['todo', 'to-do'],
-    response: "To-do App is an interactive terminal-style task manager created by Sabareesh for both Android and web, designed with a command-line aesthetic for high-efficiency task creation and tracking (GitHub: Frozen-47/To-do)."
+    response: "To-do App is an interactive terminal-style task manager created by Sabareesh for both Android and web, designed with a command-line aesthetic for high-efficiency task creation and tracking (GitHub: frozenofcl/To-do)."
   },
   {
     keywords: ['arcticdex'],
-    response: "ArcticDEX is a cross-platform, customizable science fiction terminal emulator featuring hardware monitoring and touchscreen support (GitHub: Frozen-47/ArcticDEX)."
+    response: "ArcticDEX is a cross-platform, customizable science fiction terminal emulator featuring hardware monitoring and touchscreen support (GitHub: frozenofcl/ArcticDEX)."
   },
   {
     keywords: ['solunar', 'discord'],
-    response: "Solunar is a minimal, elegant Discord theme built by Sabareesh for Vencord, tuned with balanced colors and clean aesthetics for dark and light modes (GitHub: Frozen-47/Solunar)."
+    response: "Solunar is a minimal, elegant Discord theme built by Sabareesh for Vencord, tuned with balanced colors and clean aesthetics for dark and light modes (GitHub: frozenofcl/Solunar)."
   },
   {
     keywords: ['projects', 'what has he built', 'repositories', 'portfolio works'],
-    response: "Sabareesh has 20+ active GitHub repositories. Highlights include:\n1. AIverse (https://aiverse.frozenn.in) - Open-source AI encyclopedia\n2. Grade Calculator (https://getgpa.vercel.app/) - Fast GPA/CGPA tool\n3. DevSnapz (https://github.com/DevSnapz/Landing) - Developer hub & showcase\n4. To-do App (GitHub: Frozen-47/To-do) - Terminal-styled productivity tool\n5. ArcticDEX (GitHub: Frozen-47/ArcticDEX) - Sci-fi terminal emulator\n6. Solunar (GitHub: Frozen-47/Solunar) - Minimalist Discord theme\n7. WordsMuseum (GitHub: Frozen-47/WordsMuseum) - Interactive HTML typography"
+    response: "Sabareesh has 20+ active GitHub repositories. Highlights include:\n1. AIverse (https://aiverse.frozenn.in) - Open-source AI encyclopedia\n2. Grade Calculator (https://getgpa.vercel.app/) - Fast GPA/CGPA tool\n3. DevSnapz (https://github.com/DevSnapz/Landing) - Developer hub & showcase\n4. To-do App (GitHub: frozenofcl/To-do) - Terminal-styled productivity tool\n5. ArcticDEX (GitHub: frozenofcl/ArcticDEX) - Sci-fi terminal emulator\n6. Solunar (GitHub: frozenofcl/Solunar) - Minimalist Discord theme\n7. WordsMuseum (GitHub: frozenofcl/WordsMuseum) - Interactive HTML typography"
   },
   {
     keywords: ['experience', 'work', 'timeline', 'career'],
@@ -55,7 +55,7 @@ const LOCAL_KNOWLEDGE = [
   },
   {
     keywords: ['contact', 'email', 'discord', 'reach', 'hire', 'collaborate'],
-    response: "You can reach Sabareesh directly via:\n• Email: sabareeshgm47@gmail.com\n• Discord: frozen (User ID: 1272910357517701147)\n• GitHub: https://github.com/Frozen-47\n• Portfolio: https://frozenn.in"
+    response: "You can reach Sabareesh directly via:\n• Email: sabareeshgm47@gmail.com\n• Discord: frozen (User ID: 1272910357517701147)\n• GitHub: https://github.com/frozenofcl\n• Portfolio: https://frozenn.in"
   },
   {
     keywords: ['resume', 'cv'],

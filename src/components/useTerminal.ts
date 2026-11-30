@@ -196,7 +196,7 @@ export function useTerminal({
       { text: "        .oossssso-````/ossssss+`         Memory: 3.4GiB / 16.0GiB", type: "output" },
       { text: "       -osssssso.      :ssssssso.        Languages: Java, C++, Python, TypeScript", type: "output" },
       { text: "      :osssssss/        osssso+++.       Founder: DevSnapz Community Hub", type: "highlight" },
-      { text: "     /ossssssss/        +ssssooo/-       GitHub: https://github.com/Frozen-47", type: "system" },
+      { text: "     /ossssssss/        +ssssooo/-       GitHub: https://github.com/frozenofcl", type: "system" },
       { text: "   `/ossssso+/:-        -:/+osssso+-     Website: https://frozenn.in", type: "system" },
       { text: "  `+sso+:-`                 `.-/+oso:    Soundtrack: Death Note OST 1 & 2", type: "output" },
       { text: " `++:.                           `-/+/   Colors: [██ #1793D1] [██ #50FA7B] [██ #F1FA8C] [██ #BD93F9]", type: "system" },
@@ -253,7 +253,7 @@ export function useTerminal({
         { text: "Direct Coordinates:", type: "output" },
         { text: "  Email    : sabareeshgm47@gmail.com", type: "output" },
         { text: "  Discord  : frozen (1272910357517701147)", type: "output" },
-        { text: "  GitHub   : https://github.com/Frozen-47", type: "output" },
+        { text: "  GitHub   : https://github.com/frozenofcl", type: "output" },
         { text: `Mention code '${activePasskey}' in your message for priority access.`, type: "highlight" }
       ]);
       return;
@@ -369,7 +369,7 @@ export function useTerminal({
           { text: "┌──[ ABOUT SABAREESH GANESAMOORTHI (FROZEN) ]──────────────────────────────┐", type: "system" },
           { text: `│ Role      : ${t.role.padEnd(60)} │`, type: "highlight" },
           { text: "│ Location  : Erode, Tamil Nadu, India                                     │", type: "output" },
-          { text: "│ GitHub    : https://github.com/Frozen-47                                 │", type: "system" },
+          { text: "│ GitHub    : https://github.com/frozenofcl                                │", type: "system" },
           { text: "│ Website   : https://frozenn.in                                           │", type: "system" },
           { text: "│                                                                          │", type: "output" },
           { text: "│ Systems-focused Information Technology student specializing in backend   │", type: "output" },
@@ -392,7 +392,7 @@ export function useTerminal({
             type: "output" as const
           })),
           { text: "├──────────────────────────────────────────────────────────────────────────┤", type: "system" },
-          { text: "│ View all 20+ repos on GitHub: https://github.com/Frozen-47               │", type: "success" },
+          { text: "│ View all 20+ repos on GitHub: https://github.com/frozenofcl              │", type: "success" },
           { text: "│ Tip: Type 'view projects' for interactive TUI browser.                   │", type: "system" },
           { text: "└──────────────────────────────────────────────────────────────────────────┘", type: "system" }
         ]);
@@ -457,7 +457,7 @@ export function useTerminal({
           { text: "┌──[ CONTACT COORDINATES ]─────────────────────────────────────────────────┐", type: "system" },
           { text: "│  Email     : sabareeshgm47@gmail.com                                     │", type: "output" },
           { text: "│  Discord   : frozen (1272910357517701147)                                │", type: "output" },
-          { text: "│  GitHub    : https://github.com/Frozen-47                                │", type: "output" },
+          { text: "│  GitHub    : https://github.com/frozenofcl                               │", type: "output" },
           { text: "│  Website   : https://frozenn.in                                          │", type: "output" },
           { text: "│  Location  : Erode, Tamil Nadu, India                                    │", type: "output" },
           { text: "│  Status    : Open to internships, collaborations & engineering roles     │", type: "highlight" },

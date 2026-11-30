@@ -20,9 +20,9 @@ ABOUT SABAREESH GANESAMOORTHI (FROZEN)
 
 Role: IT Student & Software Developer
 Location: Erode, Tamil Nadu, India
-Aliases: Frozen / Frozen-47
+Aliases: Frozen / frozenofcl
 Website: https://frozenn.in
-GitHub: https://github.com/Frozen-47
+GitHub: https://github.com/frozenofcl
 
 PROFILE:
 Passionate Information Technology student with a strong drive for software
@@ -116,7 +116,7 @@ Features dynamic credit management and real-time score computations.`
         type: 'file',
         content: `TO-DO APP — Interactive Terminal Planner
 --------------------------------------------------
-Repo: https://github.com/Frozen-47/To-do
+Repo: https://github.com/frozenofcl/To-do
 Type: Android / Web
 Details:
 An interactive command-line style task management application for developers who
@@ -127,7 +127,7 @@ prefer keyboard-first workflows.`
         type: 'file',
         content: `ARCTICDEX — Sci-Fi Terminal Emulator
 --------------------------------------------------
-Repo: https://github.com/Frozen-47/ArcticDEX
+Repo: https://github.com/frozenofcl/ArcticDEX
 Type: Cross-Platform Emulator
 Details:
 A cross-platform, customizable science fiction terminal emulator with advanced system
@@ -138,7 +138,7 @@ monitoring and touchscreen support.`
         type: 'file',
         content: `SOLUNAR — Discord Theme for Vencord
 --------------------------------------------------
-Repo: https://github.com/Frozen-47/Solunar
+Repo: https://github.com/frozenofcl/Solunar
 Type: Theme
 Details:
 Custom minimal Discord theme for Vencord focusing on clean UI, smooth balanced colors,
@@ -149,7 +149,7 @@ and a tranquil dark/light aesthetic.`
         type: 'file',
         content: `WORDSMUSEUM — Interactive Typography Experiments
 --------------------------------------------------
-Repo: https://github.com/Frozen-47/WordsMuseum
+Repo: https://github.com/frozenofcl/WordsMuseum
 Type: Web Experiment
 Details:
 A creative collection of interactive word-based HTML experiments exploring text art,
@@ -215,7 +215,7 @@ CONTACT COORDINATES — SABAREESH GANESAMOORTHI
 
 • Email       : sabareeshgm47@gmail.com
 • Discord     : frozen (User ID: 1272910357517701147)
-• GitHub      : https://github.com/Frozen-47
+• GitHub      : https://github.com/frozenofcl
 • Portfolio   : https://frozenn.in
 • Location    : Erode, Tamil Nadu, India
 • Open to     : Collaborations, Internships, Engineering Opportunities`
@@ -240,7 +240,7 @@ and cybersecurity. Founder of DevSnapz and contributor to 20+ open-source repos.
 Developer & Designer: Sabareesh (Frozen)
 Location: Erode, Tamil Nadu, India
 Contact: sabareeshgm47@gmail.com
-GitHub: https://github.com/Frozen-47
+GitHub: https://github.com/frozenofcl
 
 /* SITE */
 Standards: HTML5, CSS3, ES2024

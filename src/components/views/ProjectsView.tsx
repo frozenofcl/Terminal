@@ -30,7 +30,7 @@ export const ProjectsView: React.FC<ProjectsViewProps> = ({ currentLang }) => {
 
   useEffect(() => {
     setIsLoading(true);
-    fetch('https://api.github.com/users/Frozen-47/repos?sort=updated&per_page=100')
+    fetch('https://api.github.com/users/frozenofcl/repos?sort=updated&per_page=100')
       .then(res => res.json())
       .then(data => {
         if (Array.isArray(data)) setRepos(data);
@@ -105,12 +105,12 @@ export const ProjectsView: React.FC<ProjectsViewProps> = ({ currentLang }) => {
         </div>
 
         <a
-          href="https://github.com/Frozen-47"
+          href="https://github.com/frozenofcl"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#1793d1] hover:text-[#50fa7b] text-xs font-bold underline"
         >
-          github.com/Frozen-47 ↗
+          github.com/frozenofcl ↗
         </a>
       </div>
 
@@ -184,7 +184,7 @@ export const ProjectsView: React.FC<ProjectsViewProps> = ({ currentLang }) => {
 
             {isLoading && repos.length === 0 ? (
               <div className="p-8 text-center text-[#8b949e] text-xs">
-                synchronizing with api.github.com/users/Frozen-47/repos...
+                synchronizing with api.github.com/users/frozenofcl/repos...
               </div>
             ) : (
               filteredAllRepos.map((repo) => (

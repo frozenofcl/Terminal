@@ -20,10 +20,10 @@ const CODE_FILES: CodeFile[] = [
 
 export const ENGINEER = {
   name: "Sabareesh GanesaMoorthi",
-  alias: "Frozen-47",
+  alias: "frozenofcl",
   location: "Erode, Tamil Nadu, India",
   email: "frozen47.dev@gmail.com",
-  github: "https://github.com/Frozen-47",
+  github: "https://github.com/frozenofcl",
   linkedin: "https://linkedin.com/in/sabareesh-ganesamoorthi",
   
   stack: {

@@ -60,7 +60,7 @@ export const AboutView: React.FC = () => {
                 Sabareesh GanesaMoorthi
               </h1>
               <span style={{ color: theme.accent }} className="text-xs font-bold">
-                @Frozen-47
+                @frozenofcl
               </span>
             </div>
             <p className="text-zinc-400 text-xs mt-0.5">
@@ -76,7 +76,7 @@ export const AboutView: React.FC = () => {
                 <span>frozen47.dev@gmail.com</span>
               </button>
               <a
-                href="https://github.com/Frozen-47"
+                href="https://github.com/frozenofcl"
                 target="_blank"
                 rel="noreferrer"
                 style={{ borderColor: theme.border, backgroundColor: theme.surface }}

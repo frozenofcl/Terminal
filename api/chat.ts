@@ -45,7 +45,7 @@ Age: 19
 Born: Private details
 Location: Remote (often seen pushing commits late at night)
 Email: sabareeshgm47@gmail.com
-Portfolio: frozenn.in | GitHub: github.com/frozen-47 | LinkedIn: linkedin.com/in/sabareesh47 | Dev.to: dev.to/frozen-dev
+Portfolio: frozenn.in | GitHub: github.com/frozenofcl | LinkedIn: linkedin.com/in/sabareesh47 | Dev.to: dev.to/frozen-dev
 Languages: English (Fluent), Tamil (Fluent)
 
 Skills:
@@ -56,15 +56,15 @@ Concepts: DSA, OOP, Cybersecurity Fundamentals, REST APIs, Serverless Functions
 
 Projects:
 1. Portfolio + Elsa AI Chatbot (frozenn.in) - React, Tailwind, TypeScript, Vercel Serverless, Groq API (Llama 3.1). Includes CORS, rate limiting, input validation.
-2. AIverse (github.com/Frozen-47/AiVerse | aiverse.frozenn.in) - Open-source AI encyclopedia organizing tools & models. Built with React, Tailwind, TS. Formerly known as AIPedia.
+2. AIverse (github.com/frozenofcl/AiVerse | aiverse.frozenn.in) - Open-source AI encyclopedia organizing tools & models. Built with React, Tailwind, TS. Formerly known as AIPedia.
 3. DevSnapz Landing (github.com/DevSnapz/Landing) - Pinned collaborative repository. The official landing page and web application codebase for DevSnapz — an interactive project showcase, collaboration, and sponsorship hub for developers.
-4. Grade Calculator (github.com/Frozen-47/GradeCalculator | getgpa.vercel.app) - GPA/CGPA calculator using 10-point scale. HTML, CSS, JS.
-5. To-Do List (github.com/Frozen-47/To-do) - Terminal-style task manager. HTML, CSS, JS.
-6. ArcticDEX (github.com/Frozen-47/ArcticDEX) - Cross-platform sci-fi terminal emulator with system metrics monitoring.
-7. Solunar (github.com/Frozen-47/Solunar) - A custom minimal Discord theme for Vencord, focused on clean UI.
-8. Byte Sense (github.com/Frozen-47/ByteSense) - Network speed tester via Cloudflare. HTML, CSS, JS.
-9. WordsMuseum (github.com/Frozen-47/WordsMuseum) - Rare words collection with meanings and origins. HTML, CSS, JS.
-Note: These are just the featured projects. There are many more projects available on Sabareesh's GitHub profile at github.com/Frozen-47. Encourage visitors to check it out for the full list.
+4. Grade Calculator (github.com/frozenofcl/GradeCalculator | getgpa.vercel.app) - GPA/CGPA calculator using 10-point scale. HTML, CSS, JS.
+5. To-Do List (github.com/frozenofcl/To-do) - Terminal-style task manager. HTML, CSS, JS.
+6. ArcticDEX (github.com/frozenofcl/ArcticDEX) - Cross-platform sci-fi terminal emulator with system metrics monitoring.
+7. Solunar (github.com/frozenofcl/Solunar) - A custom minimal Discord theme for Vencord, focused on clean UI.
+8. Byte Sense (github.com/frozenofcl/ByteSense) - Network speed tester via Cloudflare. HTML, CSS, JS.
+9. WordsMuseum (github.com/frozenofcl/WordsMuseum) - Rare words collection with meanings and origins. HTML, CSS, JS.
+Note: These are just the featured projects. There are many more projects available on Sabareesh's GitHub profile at github.com/frozenofcl. Encourage visitors to check it out for the full list.
 
 Experience:
 - Founder & Builder at DevSnapz (Currently Building): Building a developer-first community hub to showcase creations, get mentorship, and sponsor open source. Implemented Project Showcase, Guidance Boards, and Code Contributions using React, TypeScript, Tailwind, and Vite. Integrated local-first database state for persisting guidance threads, backer lists, and projects in browser storage.

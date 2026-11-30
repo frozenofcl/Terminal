@@ -103,7 +103,7 @@ export const ResumeView: React.FC = () => {
                 <div>+91 93608 14787</div>
                 <div>Tamil Nadu, India</div>
                 <div className="flex sm:justify-end gap-3 text-sky-400 font-sans pt-1">
-                  <a href="https://github.com/Frozen-47" target="_blank" rel="noreferrer" className="hover:underline">GitHub</a>
+                  <a href="https://github.com/frozenofcl" target="_blank" rel="noreferrer" className="hover:underline">GitHub</a>
                   <span>·</span>
                   <a href="https://linkedin.com/in/sabareesh-ganesamoorthi" target="_blank" rel="noreferrer" className="hover:underline">LinkedIn</a>
                 </div>

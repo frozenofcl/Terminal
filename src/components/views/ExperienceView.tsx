@@ -56,14 +56,14 @@ export const ExperienceView: React.FC<ExperienceViewProps> = ({ currentLang, isD
       <div className="border border-[#22262e] bg-[#0d1117] p-3 space-y-2">
         <div className="flex items-center justify-between text-xs text-[#8b949e]">
           <span className="font-bold text-[#50fa7b]">
-            $ git-activity --user Frozen-47
+            $ git-activity --user frozenofcl
           </span>
           <span className="text-[#6e7681]">contributions stream</span>
         </div>
         <div className="overflow-x-auto py-1">
           <div className="min-w-[650px]">
             <GitHubCalendar
-              username="Frozen-47"
+              username="frozenofcl"
               colorScheme="dark"
               blockSize={10}
               blockMargin={4}
